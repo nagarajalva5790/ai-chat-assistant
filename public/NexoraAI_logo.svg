@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="360" viewBox="0 0 1400 360">
+  <defs>
+    <linearGradient id="brand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ee6c4d"/>
+      <stop offset="100%" stop-color="#293241"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Transparent Background -->
+
+  <!-- Minimal Premium Monogram -->
+  <g transform="translate(80,55)">
+    <rect x="0" y="0" width="250" height="250" rx="56" fill="#293241"/>
+
+    <!-- Clean N -->
+    <path d="M55 185 V65 H88 L162 159 V65 H195 V185 H162 L88 91 V185 Z"
+          fill="#ffffff"/>
+
+    <!-- Signature accent -->
+    <path d="M30 210 C85 185,145 175,220 160"
+          fill="none"
+          stroke="#ee6c4d"
+          stroke-width="10"
+          stroke-linecap="round"/>
+  </g>
+
+  <!-- Perfectly aligned wordmark block -->
+  <g transform="translate(410,120)">
+    <text x="0" y="0"
+          fill="#293241"
+          font-family="Inter, Arial, Helvetica, sans-serif"
+          font-size="96"
+          font-weight="800"
+          dominant-baseline="hanging">NEXORA</text>
+
+    <text x="4" y="125"
+          fill="#ee6c4d"
+          font-family="Inter, Arial, Helvetica, sans-serif"
+          font-size="28"
+          font-weight="700"
+          letter-spacing="6">AI</text>
+
+    <text x="70" y="125"
+          fill="#293241"
+          font-family="Inter, Arial, Helvetica, sans-serif"
+          font-size="28"
+          font-weight="500">INTELLIGENCE REIMAGINED</text>
+  </g>
+</svg>
